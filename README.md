@@ -256,7 +256,18 @@ For those who prefer containerization, Docker offers an isolated and consistent 
 
 To run SalesGPT with Docker, execute the following steps:
 
-1. **Start the Application with Docker Compose:**
+1. **Configure Environment Files:**
+
+   Create the required environment files from the provided templates:
+
+   ```bash
+   cp .env.example .env
+   cp .env.fe.example .env.fe
+   ```
+
+   Update `.env` with your required backend API credentials before starting the application.
+
+2. **Start the Application with Docker Compose:**
 
    Use the command below to start SalesGPT in detached mode:
    ```
